@@ -1,0 +1,29 @@
+<link rel="stylesheet" href="./formulario-producto.component.css">
+<h2>Agregar Producto</h2>
+
+
+<div class="grupo">
+  <label>Título del Producto</label>
+  <input
+    type="text"
+    [(ngModel)]="nombre"
+    placeholder="Ingrese el nombre">
+</div>
+
+<div class="grupo">
+  <label>Precio del Producto</label>
+  <input
+    type="number"
+    [(ngModel)]="precio"
+    placeholder="Ingrese el precio">
+</div>
+
+<button (click)="agregar()">Agregar Producto</button>
+
+<div *ngIf="!nombre" class="error">
+   El nombre no puede estar vacío
+</div>
+
+<div *ngIf="precio <= 0" class="error">
+   El precio debe ser mayor que 0
+</div>

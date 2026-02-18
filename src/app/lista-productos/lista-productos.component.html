@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="./lista-productos.component.css">
+<h2>Lista de Productos</h2>
+
+<div *ngIf="productos.length === 0">
+  No hay productos registrados
+</div>
+
+<div *ngFor="let producto of productos" class="producto">
+  <div>
+    <strong>{{ producto.nombre }}</strong>
+    <p>Precio: $ {{ producto.precio }}</p>
+  </div>
+  <button (click)="eliminar(producto.id)">
+    Eliminar
+  </button>
+</div>

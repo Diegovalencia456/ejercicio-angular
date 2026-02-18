@@ -1,0 +1,27 @@
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.producto {
+  display: flex;
+  justify-content: column;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  background-color: #afb1a4;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #b92c3a;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #861520;
+}
